@@ -1,5 +1,5 @@
 
-Türkçe için: [README_tr.md](README_tr.md)
+Türkçe için: [README.md](README.md)
 
 <p align="center">
   <a href="https://github.com/sumeyyeagir/Main2">
